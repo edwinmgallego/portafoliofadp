@@ -1,0 +1,92 @@
+/* ==== Variables de color ==== */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --primary-color: #3a7bd5;
+}
+
+
+/* Reseteo básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==== Uso de las variables ==== */
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar {
+  background: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.nav-links a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #abc2e2, #3a6073);
+}
+
+.hero-text h2 {
+  font-size: 3rem;
+}
+
+.skills-container, .projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.skill, .project-card {
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  background: #3a7bd5;
+  border: none;
+  padding: 10px 20px;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+/* Botón de cambio de tema */
+.theme-toggle {
+  background: none;
+  border: 2px solid var(--text-color);
+  color: var(--text-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
+}

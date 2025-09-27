@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio de Edwin Gallego</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+  <nav class="navbar">
+    <h1 class="logo">Edwin Gallego</h1>
+    <ul class="nav-links">
+      <li><a href="#about">Sobre mí</a></li>
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+    <!-- Botón de modo oscuro/claro -->
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+  </nav>
+</header>
+
+  <!-- Sección de presentación -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>¡Hola! Soy Edwin</h2>
+      <p>Ingeniero de desarrollo | Frontend & Backend</p>
+      <button id="btn-cv">Descargar CV</button>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="about">
+    <h2>Sobre mí</h2>
+    <p>Soy desarrollador de software con experiencia en aplicaciones web, realidad aumentada y análisis de datos.</p>
+  </section>
+
+  <!-- Habilidades -->
+  <section id="skills">
+    <h2>Habilidades</h2>
+    <div class="skills-container">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="projects">
+    <h2>Proyectos</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="img\OIP.webp" alt="Proyecto 1">
+        <h3>Proyecto 1</h3>
+        <p>Descripción breve de tu proyecto.</p>
+      </div>
+      <!-- Añade más cards de proyectos aquí -->
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Proyectos</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="https://images.theconversation.com/files/144165/original/image-20161102-27240-il6kf5.jpg" alt="Proyecto 1">
+        <h3>Proyecto 1</h3>
+        <p>Descripción breve de tu proyecto.</p>
+      </div>
+      <!-- Añade más cards de proyectos aquí -->
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contact">
+    <h2>Contacto</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Edwin Gallego</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
